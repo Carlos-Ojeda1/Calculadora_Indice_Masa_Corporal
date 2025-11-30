@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Calculadora_Indice_Masa_Corporal</string>
+    <string name="title_activity_peso">PesoAct</string>
+    <string name="title_activity_imc_clase">IMC_Clase</string>
+</resources>
